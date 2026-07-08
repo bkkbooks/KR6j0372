@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6j0372/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0372/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0372_001-T.yaml, hash: 'sha256:e578092abd835f397639e90dba39d9b0c1b44eea93e18e7770fb3557135cfd1e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0372_001-T.markers.yaml, hash: 'sha256:3ffb511c502291589c945de58ff6e2f40325fce6a9296cb070d5a6419b59941e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1658
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0372_T_001-0747a04.h.1
+    span:
+    - body
+    - 0
+    - 1658
+  label: 大隨求陀羅尼勘註正依不空譯傍外諸文助
+  type: section
+  level: 2
+metadata:
+  title: 大隨求陀羅尼勘註
+  identifiers:
+    krp: KR6j0372
+    canon: T
+    vol: '61'
+    'no': '2242'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0372.xml
+  edition:
+    short: T
+hash: sha256:849390154e15532f87ba335fe4596faf507898b336b06afcb581295e4bf88309
