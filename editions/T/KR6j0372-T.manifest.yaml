@@ -7,7 +7,7 @@ assets:
   parts:
   - {seq: 1, filename: KR6j0372_001-T.yaml, hash: 'sha256:e578092abd835f397639e90dba39d9b0c1b44eea93e18e7770fb3557135cfd1e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0372_001-T.markers.yaml, hash: 'sha256:3ffb511c502291589c945de58ff6e2f40325fce6a9296cb070d5a6419b59941e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0372_001-T.markers.yaml, hash: 'sha256:04c3f5b89be6c0e12ee40c7c507b913f8cb1224ae1491cc34d2cd298f8e99c39'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,4 @@ metadata:
     path: data/tls/KR6j0372.xml
   edition:
     short: T
-hash: sha256:849390154e15532f87ba335fe4596faf507898b336b06afcb581295e4bf88309
+hash: sha256:728f97fba5794a31b4605ee6de9317d919c3d90abd298cf7686a4c4b4c6857e2
